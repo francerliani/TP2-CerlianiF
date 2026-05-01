@@ -12,6 +12,12 @@ public class Principal {
         System.out.println("2 - Ejercicio 2");
         System.out.println("3 - Ejercicio 3");
         System.out.println("4 - Ejercicio 4");
+        System.out.println("5 - Ejercicio 5");
+        System.out.println("6 - Ejercicio 6");
+        System.out.println("7 - Ejercicio 7");
+        System.out.println("8 - Ejercicio 8");
+        System.out.println("9 - Ejercicio 9");
+        System.out.println("10 - Ejercicio 10");
 
         System.out.print("Elegí una opción: ");
         int opcion = sc.nextInt();
@@ -44,5 +50,8 @@ public class Principal {
             default:
                 System.out.println("Opción inválida");
         }
+            
+    sc.close();    
     }
+        
 }
